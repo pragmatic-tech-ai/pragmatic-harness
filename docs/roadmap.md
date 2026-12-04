@@ -11,6 +11,8 @@ policy seam stays, unused.
 - **Small context.** About 8K tokens fills after a few tool results, so context management
   comes before long tasks and multi-agent work.
 
+Work is tracked as items in `docs/backlog/` (one session per item, token-spend rules in its README).
+
 ## Steps
 
 1. **Agent definitions.** *Shipped 2026-11-23* as agent templates and sessions
